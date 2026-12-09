@@ -1,0 +1,25 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap'
+}
+
+loom {
+	mods {
+		"physics-test" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+fabricApi {
+	configureDataGeneration {
+		client = true
+		modId = "physics-test"
+	}
+}
+
+dependencies {
+	// If you add a common library module (e.g. common-lib) to settings.gradle, introduce it like this:
+	// implementation project(path: ':common-lib', configuration: 'namedElements')
+	// include project(':common-lib')
+}

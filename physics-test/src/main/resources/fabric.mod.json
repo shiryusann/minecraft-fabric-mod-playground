@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "physics-test",
+	"version": "${version}",
+	"name": "physics-test",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/physics-test/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"mod.physics.PhysicsTest"
+		],
+		"client": [
+			"mod.physics.client.PhysicsTestClient"
+		],
+		"fabric-datagen": [
+			"mod.physics.client.PhysicsTestDataGenerator"
+		]
+	},
+	"mixins": [
+		"physics-test.mixins.json",
+		{
+			"config": "physics-test.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
